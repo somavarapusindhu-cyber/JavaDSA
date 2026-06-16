@@ -1,0 +1,24 @@
+java is a high-level, object-oriented programming language developed by Oracle Corporation. It is widely used for web applications, mobile apps (Android), desktop software, and enterprise systems.
+
+1. Features of Java
+Simple – Easy to learn and use.
+Object-Oriented – Based on classes and objects.
+Platform Independent – "Write Once, Run Anywhere" (WORA).
+Secure – Provides built-in security features.
+Robust – Strong memory management and exception handling.
+Multithreaded – Supports concurrent execution.
+
+
+Basic Java Program
+public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, World!");
+    }
+}
+Output
+Hello, World!
+
+Explanation
+class → Blueprint for creating objects.
+main() → Entry point of the program.
+System.out.println() → Prints output to the console.
